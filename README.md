@@ -3,7 +3,7 @@
 An interactive, **100% procedurally generated 3D miniature fishing harbor** rendered in `Three.js` with custom `GLSL` shaders — zero external 3D models (`.glb`/`.obj`), zero CDN dependencies, and zero build step.
 
 > **Live Interactive Demo** *(enable GitHub Pages on `main` / `/ (root)`)*:
-> `https://sordnewnew.github.io/sunshower-harbor/`
+> `https://neworldline.github.io/sunshower-harbor/`
 
 ## Controls
 
